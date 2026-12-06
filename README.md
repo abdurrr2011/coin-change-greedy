@@ -75,12 +75,9 @@ tests/test_exchange.py      Tests of the original program
 .github/                    CI workflow and contribution templates
 ```
 
-Contribution guidance and tests are proposed in separate pull requests and
-become available on `main` when those pull requests are merged.
-
 ## Verify behavior
 
-Once the testing pull request is merged, run:
+Run the tests with:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -88,12 +85,11 @@ python -m unittest discover -s tests -v
 
 Six subprocess tests cover normal input, input order, zero amounts, greedy
 limitations, remainders, and division by zero. GitHub Actions checks Python
-3.10–3.14. The workflow badge reflects the default branch after CI is merged.
+3.10–3.14. The workflow badge shows CI status for the default branch.
 
 ## Contribute
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md) once
-the contributor guidance pull request is merged. Good starting points include
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md). Good starting points include
 worked examples, clearer explanations, and tests documenting current behavior.
 
 Keep `exchange.py` unchanged. Discuss any proposed algorithm change in an issue
